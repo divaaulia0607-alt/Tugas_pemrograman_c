@@ -1,4 +1,4 @@
-#include <iostream>
+include <iostream>
 
 int* buatArray(int n) {
     if (n <= 0) {
